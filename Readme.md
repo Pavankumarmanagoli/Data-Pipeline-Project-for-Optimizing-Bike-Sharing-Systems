@@ -27,10 +27,14 @@ Bike-sharing networks lose revenue and frustrate customers when bikes and docks 
 
 ### Clone and Install
 ```bash
-git clone https://github.com/Pavankumarmanagoli/Projects.git
-cd "Projects/Data Pipeline Project for Optimizing Bike-Sharing Systems"
-python3 -m venv .venv && source .venv/bin/activate
+git clone https://github.com/Pavankumarmanagoli/Data-Pipeline-Project-for-Optimizing-Bike-Sharing-Systems.git
+cd Data-Pipeline-Project-for-Optimizing-Bike-Sharing-Systems
+
+python3 -m venv .venv
+source .venv/bin/activate    # On Windows: .venv\Scripts\activate
+
 pip install google-cloud-bigquery google-cloud-storage requests schedule
+
 ```
 
 ### Configure Credentials
